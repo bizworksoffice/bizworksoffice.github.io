@@ -1,0 +1,443 @@
+{
+  "generated_at_jst": "2026-12-04 07:30 JST (Asia/Tokyo) 前後",
+  "methodology": {
+    "source": "X (search_posts_all). No posts, likes, or messages were made.",
+    "date_range": "2025-01-01T00:00:00Z 〜 2026-12-04（検索実行日）。一部クエリは期間を分割して追加取得。",
+    "queries": [
+      "配達員 スクーター おすすめ lang:ja -is:retweet",
+      "Uber 原二 (乗ってる OR 乗ってます OR おすすめ OR 何乗) lang:ja -is:retweet",
+      "(ウーバー OR ウーバーイーツ OR Uber OR 出前館 OR Wolt OR 配達) PCX lang:ja -is:retweet",
+      "(ウーバー OR Uber OR 出前館 OR Wolt OR 配達 OR デリバリー) アドレス125 lang:ja -is:retweet",
+      "(ウーバー OR Uber OR 出前館 OR Wolt OR 配達 OR デリバリー) (リード125 OR リード 125) lang:ja -is:retweet",
+      "(ウーバー OR Uber OR 出前館 OR Wolt OR 配達 OR デリバリー) (アヴェニス OR アベニス OR Avenis) lang:ja -is:retweet",
+      "(ウーバー OR Uber OR 出前館 OR Wolt OR 配達 OR デリバリー) (バーグマン OR Burgman) lang:ja -is:retweet",
+      "(ウーバー OR Uber OR 出前館 OR Wolt OR 配達 OR デリバリー) (ディオ110 OR Dio110 OR \"Dio 110\") lang:ja -is:retweet",
+      "(ウーバー OR Uber OR 出前館 OR Wolt OR 配達 OR デリバリー) (NMAX OR エヌマックス) lang:ja -is:retweet",
+      "(ウーバー OR Uber OR 出前館 OR Wolt OR 配達 OR デリバリー) (ジョルノ OR Giorno) lang:ja -is:retweet",
+      "(ウーバー OR Uber OR 出前館 OR Wolt OR 配達 OR デリバリー) (スーパーカブ OR スパカブ) lang:ja -is:retweet",
+      "(ウーバー OR Uber OR 出前館 OR Wolt OR 配達 OR デリバリー) (トリシティ OR Tricity) lang:ja -is:retweet",
+      "(ウーバー OR Uber OR 出前館 OR Wolt OR 配達 OR デリバリー) (ダンク OR Dunk) (バイク OR スクーター OR 原付 OR 原二) lang:ja -is:retweet",
+      "(ウーバー OR Uber OR 出前館 OR Wolt OR 配達 OR デリバリー) (シグナス OR グリファス OR Cygnus OR Gryphas) lang:ja -is:retweet",
+      "(ウーバー OR Uber OR 出前館 OR Wolt OR 配達 OR デリバリー) (アクシス OR AXIS) (125 OR トリート OR Z) lang:ja -is:retweet",
+      "(ウーバー OR Uber OR 出前館 OR Wolt OR 配達 OR デリバリー) (ジャイロ OR ジャイロキャノピー OR ジャイロX) lang:ja -is:retweet",
+      "(ウーバー OR Uber OR 出前館 OR Wolt OR 配達 OR デリバリー) (ジョグ OR JOG) lang:ja -is:retweet",
+      "(ウーバー OR Uber OR 出前館 OR Wolt OR 配達 OR デリバリー) (ベンリィ OR ベンリイ OR Benly) lang:ja -is:retweet",
+      "(ウーバー OR Uber OR 出前館 OR Wolt OR 配達 OR デリバリー) (KRV OR KRV180) lang:ja -is:retweet",
+      "(ウーバー OR Uber OR 出前館 OR Wolt OR 配達 OR デリバリー) (アドレスV125 OR V125) lang:ja -is:retweet",
+      "(ウーバー OR Uber OR 出前館 OR 配達員) (おすすめ OR オススメ) (スクーター OR 原二 OR PCX OR アドレス OR リード) lang:ja -is:retweet",
+      "(ロケットナウ OR \"Rocket Now\" OR Wolt) (スクーター OR PCX OR アドレス OR リード OR アヴェニス OR NMAX OR 原二) lang:ja -is:retweet",
+      "(キャリア OR リアボックス) (ウーバー OR Uber OR 出前館) (原二 OR スクーター) lang:ja -is:retweet"
+    ],
+    "max_results_per_call": 25,
+    "approx_x_search_calls": 41,
+    "raw_unique_posts": 691,
+    "raw_unique_authors_in_matched_posts": 492,
+    "count_rule": "配達（Uber Eats / 出前館 / Wolt / ロケットナウ等）のためにその車種に乗っている、または配達用として勧めている、投稿者アカウントを名寄せして1カウント。販売店・レンタル広告・出品、他人の車の目撃、購入相談のみ、将来の購入検討のみ、ボット、名称の誤検出は除外。同一アカウントが複数車種に該当する場合は車種ごとにカウント。",
+    "limitations": [
+      "全投稿の悉皆調査ではない。各クエリは最大25件×いくつかの期間スライスで、ヒット件数の多い車種（特にPCX、スーパーカブ、ジャイロ）は実際の言及量に対して過少抽出になりやすい。",
+      "モデル名を投稿する人に偏る。黙って乗っている人は入らない。",
+      "新しい投稿ほど拾われやすい（recency）。",
+      "カウントは除外を厳しめにした下限であり、言及の多さそのものの順位とは一致しない場合がある。",
+      "スーパーカブは50/110/クロスカブ、ジョグは50cc中心、バーグマンは200の言及が混じる、シグナスはXとグリファスが混在する。"
+    ]
+  },
+  "scooters": [
+    {
+      "model": "PCX",
+      "maker": "ホンダ",
+      "class": "原付二種",
+      "price_jpy_incl_tax": 379500,
+      "price_source_url": "https://www.honda.co.jp/PCX/",
+      "rider_accounts_count": 21,
+      "reasons": [
+        "配達に向く（最適解という評価）",
+        "短期間の高走行",
+        "雨天でもスクーターで稼働しやすい",
+        "屋根付き仕様",
+        "スマートキー",
+        "疲れにくい姿勢",
+        "配達向きという評価",
+        "専業での使用",
+        "リアボックスでの積載",
+        "屋根付きへの改造",
+        "乗り心地は良い",
+        "車体が大きく小回りではアドレスV125に劣るという声",
+        "長期使用",
+        "車体が重いという声",
+        "Dio110より件数をこなしやすい",
+        "疲れにくい",
+        "雨天の転倒リスク",
+        "高速を走れる（PCX160）",
+        "配達歴の長い配信者によるおすすめ",
+        "125ccクラスならPCXという推薦",
+        "取り回しの良さ",
+        "燃費",
+        "機能",
+        "航続距離",
+        "リセール",
+        "パーツの豊富さ"
+      ],
+      "example_post_urls": [
+        "https://x.com/saisoku_eta/status/2128480931887636490",
+        "https://x.com/JAMESUber186871/status/2128370247002714273",
+        "https://x.com/deliverysiteru/status/2126880999875514873"
+      ],
+      "price_note": "PCX（124cc）の税込メーカー希望小売価格。同ページのPCX160は462,000円で軽二輪。"
+    },
+    {
+      "model": "Dio110",
+      "maker": "ホンダ",
+      "class": "原付二種",
+      "price_jpy_incl_tax": 250800,
+      "price_source_url": "https://www.honda.co.jp/Dio110/",
+      "rider_accounts_count": 12,
+      "reasons": [
+        "リアボックスの床が傾斜して汁物が難しい",
+        "物理キーが面倒",
+        "段差を拾いやすい",
+        "価格（ローン購入）",
+        "デリバリー専用として元が取りやすい",
+        "大容量リアボックス（65L）が使いやすい",
+        "以前の車として高走行でも大きな不具合が少なかった",
+        "新基準原付ライトでの使用",
+        "坂道でも走れる",
+        "スマートキー付きが配達向き",
+        "1日に何度も鍵を抜き差ししなくてよい",
+        "配達歴の長い配信者によるおすすめ",
+        "価格（125ccクラスで安い）",
+        "PCXより軽い車体を求める場合の無難な選択"
+      ],
+      "example_post_urls": [
+        "https://x.com/kikankohancho/status/2125154586323472621",
+        "https://x.com/ruki_417ok/status/2127258064655208920",
+        "https://x.com/makuriya346/status/2126548084524208621"
+      ],
+      "price_note": "Dio110・ベーシックの税込メーカー希望小売価格。"
+    },
+    {
+      "model": "シグナスグリファス",
+      "maker": "ヤマハ",
+      "class": "原付二種",
+      "price_jpy_incl_tax": 374000,
+      "price_source_url": "https://www.yamaha-motor.co.jp/mc/lineup/cygnus-gryphus/spec.html",
+      "rider_accounts_count": 10,
+      "reasons": [
+        "フーデリ用に用意",
+        "全損後に乗り換えを検討（元々シグナスXで配達）",
+        "取り回しの良さ",
+        "乗り降りと取り回しが楽な水冷車の一例"
+      ],
+      "example_post_urls": [
+        "https://x.com/tomatonohoshi/status/2128069535865725072",
+        "https://x.com/company314786/status/2123302952115003677",
+        "https://x.com/mick39ai/status/2121285335607075321"
+      ],
+      "price_note": "投稿には旧型シグナスXでの配達利用も含まれる。"
+    },
+    {
+      "model": "アドレス125",
+      "maker": "スズキ",
+      "class": "原付二種",
+      "price_jpy_incl_tax": 280500,
+      "price_source_url": "https://www1.suzuki.co.jp/motor/lineup/uz125neym6/",
+      "rider_accounts_count": 8,
+      "reasons": [
+        "エンジン不調が出やすいという整備面の声",
+        "耐久（メーターケーブルやプラグが消耗品になる）",
+        "Uber用として所有",
+        "中古をUber用に購入・カスタム（屋根付き）",
+        "長距離寄りの配達向き",
+        "価格がLEADより安い"
+      ],
+      "example_post_urls": [
+        "https://x.com/umumum6186/status/2107156948571541842",
+        "https://x.com/hrkrimcaad1/status/2091545022500110590",
+        "https://x.com/kjyIHMmdBu96983/status/2088019914493980868"
+      ]
+    },
+    {
+      "model": "アドレスV125",
+      "maker": "スズキ",
+      "class": "原付二種",
+      "price_jpy_incl_tax": null,
+      "price_source_url": null,
+      "rider_accounts_count": 8,
+      "reasons": [
+        "軽い",
+        "小さい",
+        "フラットフロアで乗り降りしやすい",
+        "押し歩きが楽",
+        "センタースタンドが容易",
+        "空冷で丈夫",
+        "パーツが安価",
+        "小回りが利く",
+        "配達ではPCXより使いやすいという声",
+        "主力車の一つ",
+        "使用頻度が高い",
+        "中古が安い",
+        "部品交換は必要",
+        "都内の軒数こなし向けという評価",
+        "配達の最適解という評価"
+      ],
+      "example_post_urls": [
+        "https://x.com/Uber_nobuu/status/2099604779433599162",
+        "https://x.com/WakuMana1/status/2119302191014187449",
+        "https://x.com/miyazakiyukao/status/2112837875482116218"
+      ],
+      "price_note": "生産終了。現行のメーカー希望小売価格は公式サイトで確認できなかった。"
+    },
+    {
+      "model": "NMAX",
+      "maker": "ヤマハ",
+      "class": "原付二種",
+      "price_jpy_incl_tax": 389400,
+      "price_source_url": "https://www.yamaha-motor.co.jp/mc/lineup/nmax/spec.html",
+      "rider_accounts_count": 7,
+      "reasons": [
+        "サイドスタンドキャンセラーで配達がスムーズ",
+        "サスペンション交換で汁物がこぼれにくいことを期待",
+        "配達歴の長い配信者によるおすすめ",
+        "軽二輪なら遊び機能も含めNMAX",
+        "取り回しの良さ",
+        "安定感",
+        "長時間でも疲れにくい",
+        "燃費（投稿では約41km/L）",
+        "高速を走れる（NMAX155）"
+      ],
+      "example_post_urls": [
+        "https://x.com/uber_uber_chiba/status/2117047647408447811",
+        "https://x.com/meteodoc/status/2096842405786136981",
+        "https://x.com/D_R_LAB/status/2120545268605362493"
+      ],
+      "price_note": "NMAX ABSの税込メーカー希望小売価格。日本仕様は原付二種。投稿にはNMAX155への言及もある。"
+    },
+    {
+      "model": "リード125",
+      "maker": "ホンダ",
+      "class": "原付二種",
+      "price_jpy_incl_tax": 352000,
+      "price_source_url": "https://www.honda.co.jp/LEAD125/",
+      "rider_accounts_count": 5,
+      "reasons": [
+        "新車でも警告灯・エンスト・リアタイヤ早期摩耗の不具合報告あり",
+        "メットインが広い方が収納に良い",
+        "燃費",
+        "機能",
+        "航続距離",
+        "リセール",
+        "パーツ",
+        "PCXより取り回しが良いという声",
+        "速さ（ウーバー最速という評価）",
+        "取り回しの良さ"
+      ],
+      "example_post_urls": [
+        "https://x.com/Tazawa_Gyosei/status/2113177088102629469",
+        "https://x.com/rentyontoko/status/2120871125592739886",
+        "https://x.com/Uber_BOROM/status/1972195203839938956"
+      ]
+    },
+    {
+      "model": "アクシスZ",
+      "maker": "ヤマハ",
+      "class": "原付二種",
+      "price_jpy_incl_tax": 292600,
+      "price_source_url": "https://www.yamaha-motor.co.jp/mc/lineup/axis-z/spec.html",
+      "rider_accounts_count": 4,
+      "reasons": [
+        "以前アクシスZに乗っていた（のちリード125へ）",
+        "車体が軽い",
+        "10インチタイヤで小回りが利く",
+        "長距離より市街地配達向き",
+        "軽く小さい車体やフラットフロアが配達向きという考え",
+        "取り回しの良さ"
+      ],
+      "example_post_urls": [
+        "https://x.com/rentyontoko/status/2120871125592739886",
+        "https://x.com/hitomishiry3/status/2081712221898539457",
+        "https://x.com/Uber_nobuu/status/2099604779433599162"
+      ]
+    },
+    {
+      "model": "ジャイロ",
+      "maker": "ホンダ",
+      "class": "原付一種",
+      "price_jpy_incl_tax": 570900,
+      "price_source_url": "https://www.honda.co.jp/content/dam/site/www/GYRO/cq_img/gyro_canopy_catalog.pdf",
+      "rider_accounts_count": 4,
+      "reasons": [
+        "ボックスに入りきらない荷物がある",
+        "ボックス破損の修理が発生",
+        "キャノピーを主力の一つとして使用",
+        "屋根付き車両の比較動画での推薦"
+      ],
+      "example_post_urls": [
+        "https://x.com/fooddeligoga/status/2124876230117978579",
+        "https://x.com/deliverynoyome/status/2120720344961142845",
+        "https://x.com/miyazakiyukao/status/2112837875482116218"
+      ],
+      "price_note": "ジャイロキャノピーの税込メーカー希望小売価格（カタログ、2025年4月現在の記載）。ジャイロX［スタンダード］は426,800円、［ベーシック］は404,800円。投稿はキャノピー中心。"
+    },
+    {
+      "model": "バーグマンストリート125EX",
+      "maker": "スズキ",
+      "class": "原付二種",
+      "price_jpy_incl_tax": 317900,
+      "price_source_url": "https://www1.suzuki.co.jp/motor/lineup/ub125lnmm6/",
+      "rider_accounts_count": 4,
+      "reasons": [
+        "配達歴の長い配信者によるおすすめ"
+      ],
+      "example_post_urls": [
+        "https://x.com/ANNA_MERRYMAKER/status/2085625135361654814",
+        "https://x.com/toyota_xx65/status/2072223266572525931",
+        "https://x.com/DeliveryPekochi/status/2062430906435183080"
+      ],
+      "price_note": "投稿にはバーグマン200など他排気量への言及もある。カウントはバーグマン名での配達利用・推薦。"
+    },
+    {
+      "model": "ジョグ",
+      "maker": "ヤマハ",
+      "class": "原付一種",
+      "price_jpy_incl_tax": 181500,
+      "price_source_url": "https://www.yamaha-motor.co.jp/mc/lineup/jog/spec.html",
+      "rider_accounts_count": 3,
+      "reasons": [
+        "アヴェニス整備中の代車としてUber登録して使用",
+        "ジョグからキャノピーへ乗り換えた例",
+        "配達用途だけならジョグやアヴェニスで足りるという声"
+      ],
+      "example_post_urls": [
+        "https://x.com/teketeke721/status/1942734702231839212",
+        "https://x.com/3coins_driver/status/2125383534881972597",
+        "https://x.com/we0__0ew/status/1917770369035034677"
+      ],
+      "price_note": "ジョグ（50cc）の税込メーカー希望小売価格。ジョグ デラックスは194,700円。投稿の多くは50cc旧型。JOG125は税込277,200円・原付二種で、公式では発売日2027年2月18日（https://www.yamaha-motor.co.jp/mc/lineup/jog125/）。"
+    },
+    {
+      "model": "スーパーカブ",
+      "maker": "ホンダ",
+      "class": "原付二種",
+      "price_jpy_incl_tax": 352000,
+      "price_source_url": "https://www.honda.co.jp/SUPERCUB/",
+      "rider_accounts_count": 3,
+      "reasons": [
+        "クロスカブを使い潰す前提での通勤・Uber利用",
+        "スーパーカブ50でUber配達",
+        "使用頻度はダンク・V125に次ぐ"
+      ],
+      "example_post_urls": [
+        "https://x.com/Nori_nushi/status/2114345851774718377",
+        "https://x.com/s0gpta1/status/2117664462098600254",
+        "https://x.com/RnMcn6/status/2079841416738726138"
+      ],
+      "price_note": "スーパーカブ110の税込メーカー希望小売価格（原付二種）。同ページのスーパーカブ50は247,500円・原付一種で2025年10月生産終了。投稿は50/110/クロスカブが混在。"
+    },
+    {
+      "model": "ダンク",
+      "maker": "ホンダ",
+      "class": "原付一種",
+      "price_jpy_incl_tax": 229900,
+      "price_source_url": "https://www.honda.co.jp/GIORNO/",
+      "rider_accounts_count": 3,
+      "reasons": [
+        "軽く取り回しやすい",
+        "50ccは遅い",
+        "乗り味が自分に合っていた",
+        "タンク容量はベンリィより小さい",
+        "スクーター形状が配達向き",
+        "価格"
+      ],
+      "example_post_urls": [
+        "https://x.com/RnMcn6/status/2079806232379224217",
+        "https://x.com/ichi_delivery/status/2065243483896705104",
+        "https://x.com/1taro_uber_e/status/2009298204588913129"
+      ],
+      "price_note": "Dunkの税込メーカー希望小売価格。ジョルノ／タクト／Dunkは2025年10月生産終了と公式に記載。"
+    },
+    {
+      "model": "トリシティ",
+      "maker": "ヤマハ",
+      "class": "原付二種",
+      "price_jpy_incl_tax": 572000,
+      "price_source_url": "https://www.yamaha-motor.co.jp/mc/lineup/tricity/",
+      "rider_accounts_count": 3,
+      "reasons": [
+        "走行中の安定感は高い",
+        "取り回しが重い",
+        "燃費が悪い"
+      ],
+      "example_post_urls": [
+        "https://x.com/joe13mejina_ue/status/2127290763688194084",
+        "https://x.com/keichanTRICITY/status/2111757036316741679",
+        "https://x.com/kyomaru164/status/2127907344172646546"
+      ],
+      "price_note": "トリシティ125 ABSの税込メーカー希望小売価格。公式ページは2026年夏生産終了予定と表示。投稿には155の言及もある。"
+    },
+    {
+      "model": "アヴェニス125",
+      "maker": "スズキ",
+      "class": "原付二種",
+      "price_jpy_incl_tax": 284900,
+      "price_source_url": "https://www1.suzuki.co.jp/motor/lineup/un125nem6/",
+      "rider_accounts_count": 2,
+      "reasons": [
+        "Uberに登録して使用",
+        "配達用途だけならアヴェニスで足りるという声"
+      ],
+      "example_post_urls": [
+        "https://x.com/teketeke721/status/1942734702231839212",
+        "https://x.com/we0__0ew/status/1917770369035034677"
+      ]
+    },
+    {
+      "model": "ジョルノ",
+      "maker": "ホンダ",
+      "class": "原付一種",
+      "price_jpy_incl_tax": 209000,
+      "price_source_url": "https://www.honda.co.jp/GIORNO/",
+      "rider_accounts_count": 2,
+      "reasons": [
+        "他車の不調時にUberへ復帰させて使った",
+        "配達用の車両登録を試している"
+      ],
+      "example_post_urls": [
+        "https://x.com/hiyatoireiko/status/1937087473542443224",
+        "https://x.com/CHIExoxoxoxo/status/2082339048803402123"
+      ],
+      "price_note": "ジョルノの税込メーカー希望小売価格。2025年10月生産終了と公式に記載。"
+    },
+    {
+      "model": "ベンリィ",
+      "maker": "ホンダ",
+      "class": "原付一種",
+      "price_jpy_incl_tax": 242000,
+      "price_source_url": "https://www.honda.co.jp/BENLY/",
+      "rider_accounts_count": 2,
+      "reasons": [
+        "タンク容量が大きい",
+        "乗り味はダンクの方が合っていたという声",
+        "最初から荷台があり水平で配達向き（ベンリィ110への言及）"
+      ],
+      "example_post_urls": [
+        "https://x.com/ichi_delivery/status/2065243483896705104",
+        "https://x.com/kikankohancho/status/2111483001632911650"
+      ],
+      "price_note": "ベンリィの税込メーカー希望小売価格。ベンリィ プロは253,000円。2017年10月発表、2025年10月生産終了。投稿にはベンリィ110への言及もある。"
+    },
+    {
+      "model": "KRV180",
+      "maker": "キムコ",
+      "class": "軽二輪",
+      "price_jpy_incl_tax": 561000,
+      "price_source_url": "https://kymco.jp/products-3/bike_products/krv180tcs/",
+      "rider_accounts_count": 1,
+      "reasons": [
+        "好みの車だが当初は配達に不向きと思っていたが、使ってみるとあり、という声"
+      ],
+      "example_post_urls": [
+        "https://x.com/sannomiya_uber/status/2043348512985993412"
+      ],
+      "price_note": "KYMCO-KRV180TCSの税込メーカー希望小売価格。排気量175.1ccのため軽二輪。"
+    }
+  ]
+}

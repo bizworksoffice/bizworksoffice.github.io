@@ -1,0 +1,15 @@
+{
+  "name": "アヴェニス手帳",
+  "short_name": "アヴェニス手帳",
+  "description": "アヴェニス125の整備・配達・故障コードの記録。この端末の中だけに保存します。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff4ec",
+  "theme_color": "#fff4ec",
+  "lang": "ja",
+  "icons": [
+    { "src": "./icons/orange-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/orange-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
