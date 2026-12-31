@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Delivenue Keeper は移転しました</title>
+<noscript><meta id="fallback-redirect" http-equiv="refresh" content="0; url=https://delivenue-keeper.pages.dev/">
+</noscript>
+<script>
+(function () {
+  var origin = 'https://delivenue-keeper.pages.dev';
+  var path = location.pathname;
+  var prefix = '/delivenue-keeper';
+  if (path === prefix || path === prefix + '/') path = '/';
+  else if (path.indexOf(prefix + '/') === 0) path = path.slice(prefix.length);
+  else path = '/';
+  var target = origin + path + location.search + location.hash;
+  window.delivenueRedirectTarget = target;
+
+  // 旧サービスワーカーとオフライン用キャッシュを解除する。端末の記録は消さない。
+  // 同じ github.io 上の別プロジェクトには触れない。
+  if ('serviceWorker' in navigator && /^https?:/.test(location.protocol)) {
+    navigator.serviceWorker.getRegistrations().then(function (regs) {
+      return Promise.all(regs.filter(function (reg) {
+        var scope = new URL(reg.scope);
+        return scope.pathname === prefix + '/' || scope.pathname === prefix + '/full/';
+      }).map(function (reg) { return reg.unregister(); }));
+    }).then(function () {
+      if (!window.caches) return;
+      return caches.keys().then(function (keys) {
+        return Promise.all(keys.filter(function (key) {
+          return key.indexOf('avenis-techou-v') === 0 || key.indexOf('delivenue-tiles-') === 0 ||
+                 key.indexOf('avenis-techou-full-') === 0 || key.indexOf('delivenue-full-tiles-') === 0;
+        }).map(function (key) { return caches.delete(key); }));
+      });
+    }).catch(function () {});
+  }
+
+  var saved = null;
+  try {
+    var raw = localStorage.getItem('avenis-techou-v1');
+    if (raw && !localStorage.getItem('delivenue-moved-backup-ack')) saved = JSON.parse(raw);
+  } catch (e) { saved = null; }
+  var pause = !!(saved && saved.vehicle && Array.isArray(saved.items) && Array.isArray(saved.logs));
+  if (pause) {
+    var meta = document.getElementById('fallback-redirect');
+    if (meta) meta.remove();
+  } else {
+    location.replace(target);
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    document.getElementById('next').href = target;
+    if (!pause) return;
+    document.getElementById('message').textContent = 'この端末のブラウザに、移転前の記録が残っています。必要なら保存してから新しいサイトへ進んでください。';
+    document.getElementById('backup').hidden = false;
+    document.getElementById('save').addEventListener('click', function () {
+      var keys = ['vehicle','settings','items','logs','shifts','expenses','transactions','assets','sessions','quests'];
+      var data = { app: 'avenis-techou', version: 1, exportedAt: new Date().toISOString() };
+      keys.forEach(function (k) { data[k] = saved[k]; });
+      var blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'delivenue-keeper-backup.json';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(function () { URL.revokeObjectURL(a.href); }, 10000);
+    });
+    document.getElementById('next').addEventListener('click', function () {
+      try { localStorage.setItem('delivenue-moved-backup-ack', '1'); } catch (e) {}
+    });
+  });
+})();
+</script>
+<style>
+body{margin:0;padding:32px 20px;font:17px/1.6 -apple-system,BlinkMacSystemFont,sans-serif;background:#f3efe4;color:#1c120c}
+main{max-width:32rem;margin:auto}a{color:#c2410c}button{font:inherit;padding:10px 14px}small{color:#5c4336}
+</style>
+</head>
+<body>
+<main>
+<h1>Delivenue Keeper は移転しました</h1>
+<p id="message">新しいサイトへ移動しています。</p>
+<div id="backup" hidden>
+<p><button type="button" id="save">以前の記録をJSONで保存</button></p>
+<small>このJSONにはレシート画像と走行軌跡は含まれません。新しいサイトでは、同じ種類のページで「設定」からJSONを読み込んでください。</small>
+</div>
+<p><a id="next" href="https://delivenue-keeper.pages.dev/">新しいサイトを開く</a></p>
+<p><small>© 2026 bizworksoffice. All rights reserved.</small></p>
+</body>
+</html>
